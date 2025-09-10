@@ -1,0 +1,26 @@
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+*.csv
+*.json
+*.xlsx
+
+.ipynb_checkpoints/
